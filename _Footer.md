@@ -1,0 +1,1 @@
+[sqlseed](https://github.com/sunbos/sqlseed) · [正式文档 / Documentation](https://sunbos.github.io/sqlseed/) · [支持范围 / Support](https://sunbos.github.io/sqlseed/maintainable-release/) · [AGPL-3.0-or-later](https://github.com/sunbos/sqlseed/blob/main/LICENSE)
